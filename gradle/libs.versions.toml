@@ -39,7 +39,7 @@ koin-compose = { module = "io.insert-koin:koin-compose", version = "1.1.2" }
 koin-androidx-compose = { module = "io.insert-koin:koin-androidx-compose", version.ref = "koin" }
 koin-android = { module = "io.insert-koin:koin-android", version.ref = "koin" }
 kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version = "1.8.0" }
-material-compose = { module = "androidx.compose.material3:material3", version = "1.2.1" }
+material-compose = { module = "androidx.compose.material3:material3", version = "1.5.0" }
 molecule-runtime = { module = "app.cash.molecule:molecule-runtime", version = "1.4.1" }
 sqldelight-coroutines-extensions = { module = "app.cash.sqldelight:coroutines-extensions", version.ref = "sqldelight" }
 sqldelight-driver-android = { module = "app.cash.sqldelight:android-driver", version.ref = "sqldelight" }
